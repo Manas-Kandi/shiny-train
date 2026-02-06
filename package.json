@@ -1,0 +1,46 @@
+{
+  "name": "shiny-train",
+  "version": "1.0.0",
+  "description": "A modern web application built with cutting-edge technologies",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "build": "webpack --mode production",
+    "lint": "eslint src/",
+    "format": "prettier --write src/"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "express",
+    "postgresql",
+    "typescript",
+    "tailwindcss"
+  ],
+  "author": "Manas Kandi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Manas-Kandi/shiny-train.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Manas-Kandi/shiny-train/issues"
+  },
+  "homepage": "https://github.com/Manas-Kandi/shiny-train#readme",
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.5.0",
+    "eslint": "^8.42.0",
+    "prettier": "^2.8.8",
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "dotenv": "^16.1.4"
+  }
+}
